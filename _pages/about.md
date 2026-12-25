@@ -3,7 +3,7 @@ layout: about
 title: About Me
 permalink: /
 home_hero: true
-hero_affiliation: "Duke University · Expected Graduation in May 2029"
+hero_affiliation: "Duke University · Expected Graduation in December 2028"
 hero_tagline: "Electrical & Computer Engineering"
 # Change engineering_image below to replace the landscape photo beneath the heading.
 engineering_image: "/assets/img/inCar.png"
@@ -19,7 +19,7 @@ profile:
   # Durham, NC and Clemson, SC<br>
   # Major: ECE<br>
   # Minor: Economics<br>
-  # Expected Graduation: May 2029<br>
+  # Expected Graduation: December 2028<br>
   # Languages: English · Chinese · German
 
 #selected_papers: true # includes a list of papers marked as "selected={true}"
