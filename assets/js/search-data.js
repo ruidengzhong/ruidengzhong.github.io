@@ -105,7 +105,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/resume_pdf.pdf", "_blank");
+          window.open("/assets/pdf/RuidengZhongResume.pdf", "_blank");
         },
       },{
         id: 'social-email',
